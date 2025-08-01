@@ -1,0 +1,289 @@
+* {
+    font-family: sans-serif;
+    margin: 0%;
+    box-sizing: border-box;
+    /* border:1px solid red; */
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1% 0% 1% 0%;
+    box-shadow: 1px 2px 3px 2px #e7e5e5;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.btn {
+    background-color: #002970;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border: none;
+    border-radius: 20px;
+}
+
+/* section 1 */
+.sec {
+    background-color: #e8f8fd;
+    padding: 3%;
+}
+
+.p1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.5% 2% 1% 2%;
+}
+
+.p11 {
+    display: flex;
+    flex-direction: row;
+}
+
+.p11 a {
+    margin-left: 10%;
+    display: flex;
+    flex-direction: row;
+}
+
+.p12 img {
+    float: right;
+}
+
+.p2 {
+    background-color: white;
+    margin: 2% 3% 0% 3%;
+    padding: 1%;
+    border: 1px solid #bfbebe;
+    border-radius: 5px;
+
+}
+
+.p21 {
+    display: flex;
+    flex-direction: row;
+}
+
+.p21 span {
+    display: flex;
+    flex-direction: row;
+    margin-right: 3%;
+}
+
+.p21 span input {
+    transform: scale(1.4);
+    margin-right: 5px;
+}
+
+.p22 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 2% 0% 2% 0%;
+
+}
+
+.search {
+    background-color: #00baf2;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 14px;
+    padding: 16px;
+}
+
+.p23 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.p23 span {
+    margin-right: 2%;
+    margin-top: 1%;
+}
+
+.armed {
+    border-radius: 5px;
+    border: 1px solid #dbd8d8;
+    padding: 1%;
+}
+
+.p3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 3%;
+}
+
+.p3 img {
+    width: 30%;
+    border-radius: 9px;
+    margin-right: 1%;
+}
+
+.main-container {
+    background-color: whitesmoke;
+    padding: 2% 5%
+}
+
+.recharge-bill-parent {
+    display: flex;
+    gap: 20px
+}
+
+.recharges,
+.bill-payments {
+    background-color: white;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.recharge-bill-parent h2 {
+    font-size: 1.1rem;
+}
+
+.recharge-operations {
+    margin: 2% 10px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.recharge-operations a {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    width: 20%;
+    text-decoration: none;
+    color: black;
+    min-height: 100px;
+    padding: 17px 0%;
+}
+
+.recharge-operations a>i {
+    font-size: 1.5rem;
+}
+
+.recharge-operations a:hover {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px rgba(152, 147, 147, 0.4);
+}
+
+.recharge-operations .fa-arrow-right {
+    background-color: #e9f8fd;
+    border-radius: 50%;
+    padding: 10%;
+}
+
+.price {
+    font-size: 3rem;
+    text-align: center;
+
+}
+
+.price span {
+    color: red;
+}
+
+.recharge-operations-footer {
+    display: flex;
+}
+/*section3 */
+.sec3{
+    padding: 2%;
+    background-color:#f7f9fc;
+}
+.wrap{
+    background-color: white;
+    margin: 2%;
+    display: flex;
+    flex-direction: row;
+    padding: 5%;
+    border-radius: 5px;
+}
+.content3 h1{
+      font-size: 50px;
+      margin-top: 2%;
+      margin-bottom: 2%;
+}
+.content3 p{
+    font-size: 20px;
+}
+.btn3{
+    background-color: #002970;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    padding: 2%;
+    width: 25%;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+.sec4{
+    padding: 2%;
+    background-color:#f7f9fc;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.content4 h1{
+     font-size: 50px;
+     margin-top: 2%;
+     margin-bottom: 2%;
+}
+.content4 p{
+    font-size: 20px;
+}
+
+.btn4{
+    background-color: #002970;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    padding: 2%;
+    width: 25%;
+    font-weight: bold;
+    font-size: 10px;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+.insurance booking h1{
+   
+ font-size: 50px;
+margin-top: 2%;
+margin-bottom: 2%;
+}
+.insurance booking p{
+    font-size: 20px;
+}
+.btn5{
+    background-color: #002970;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    padding: 2%;
+    width: 25%;
+    font-weight: bold;
+    font-size: 10px;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
